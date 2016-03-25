@@ -1,7 +1,6 @@
-Welcome to the dojo_rules wiki! In this wiki we'll provide you with information you can use to create your own dojo!
+Welcome to the dojo_rules wiki!
+[![Build Status](https://secure.travis-ci.org/rails/arel.svg?branch=master)](http://travis-ci.org/rails/arel)
 
-All members should read the rules
 
-[link](https://github.com/deadlyvipers)
 
-https://github.com/deadlyvipers
+![ayy lmao](http://i1.kym-cdn.com/photos/images/facebook/000/632/652/6ca.jpg)
